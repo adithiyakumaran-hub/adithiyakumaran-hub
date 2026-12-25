@@ -7,7 +7,9 @@ I'm an Electronics and Communication Engineering student passionate about buildi
 My primary focus is **Digital VLSI, RTL Design, SoC Architecture and Physical Design**, while continuously exploring Embedded Systems and AI/ML-driven engineering.
 
 ---
-
+<p align="center">
+  <img src="./github-banner.png" width="100%" alt="Adithiya Kumaran - VLSI and SoC Design"/>
+</p>
 ## 🔬 Engineering Domains
 
 **01. VLSI & Digital Design**
