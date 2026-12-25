@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./github-banner.png" width="100%" alt="Adithiya Kumaran - VLSI and SoC Design"/>
+</p>
 # Hi, I'm Adithiya Kumaran R K 👋
 
 ### Aspiring VLSI & SoC Design Engineer | ECE Undergraduate
